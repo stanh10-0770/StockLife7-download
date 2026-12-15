@@ -61,7 +61,7 @@ StockLife7 的視窗要用到 Windows 的「Microsoft Edge WebView2」元件。W
 1. 到 https://tailscale.com/ 申請帳號（免費的個人方案；用 Google 帳號登入就可以）。
 2. 在電腦上安裝 Tailscale（https://tailscale.com/download），用剛才的帳號登入。
 3. 在 Android 手機的 Play 商店安裝 Tailscale，登入**同一個帳號**。
-4. 回到電腦上的 StockLife7：設定引導第 4 步，或之後到「設定 → 一般」最下面的「手機連線」，有一個網址，按〔複製網址〕傳到手機，用手機的 Chrome 打開。
+4. 回到電腦上的 StockLife7：設定引導第 4 步，或之後到「設定 → 手機連線」分頁，有一個網址，按〔複製網址〕傳到手機，用手機的 Chrome 打開。
 
 - 電腦上的 StockLife7 開著時手機才連得到。電腦關著時，打開過一次的手機可以先記收支、股票買賣，連上後再送回電腦。
 - 手機打開後，可以用 Chrome 選單的「加到主畫面」，之後從主畫面的圖示打開。
